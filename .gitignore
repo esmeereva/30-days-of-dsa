@@ -1,0 +1,14 @@
+# Compiled C++ binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# macOS / Linux extensionless executables (ignores files with no extension inside day folders)
+day*/*
+!day*/*.*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.dSYM/
