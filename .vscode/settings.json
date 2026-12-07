@@ -3,5 +3,11 @@
     "files.exclude": {
         "**/*.exe": true,
         "**/*.out": true
+    },
+
+    "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
     }
 }
